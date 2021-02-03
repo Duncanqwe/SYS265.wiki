@@ -1,9 +1,9 @@
 Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operations/deploy-sensu/install-sensu/)
 
-**Sensu Backend Install For Centos:**\
+**Sensu Backend Install For Centos:**
 
-1. _Add the Sensu repository_\
-* curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash\
+1. _Add the Sensu repository_
+* curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash
 
 2. _Install the sensu-go-backend package_
 * sudo yum install sensu-go-backend
@@ -39,4 +39,16 @@ Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operatio
 * command-line tool for managing resources within Sensu.
 * It calls Sensu’s HTTP API to create, read, update, and delete resources, events, and entities.
 
-2.
+2. _Add the Sensu repository_
+* curl https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash
+
+3. _Install the sensu-go-cli package_
+* sudo yum install sensu-go-cli
+
+4. _To start using sensuctl, run sensuctl configure and log in with your user credentials, namespace, and Sensu backend URL._
+* _Use the following code to configure sensuctl with default values_
+* sensuctl configure -n \
+* --username 'YOUR_USERNAME' \
+* --password 'YOUR_PASSWORD' \
+* --namespace default \
+* --url 'http://127.0.0.1:8080'
