@@ -82,7 +82,7 @@ Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutor
 6. _Keepalive Events_
 * _To confirm that the agent is registered with Sensu and is sending keepalive events, open the entity page in the web ui or run_ sensuctl entity list
 
-7._ To run an example event run the following in the events API:_  
+7. _To run an example event run the following in the events API:_  
 curl -X POST \  
 -H 'Content-Type: application/json' \  
 -d '{  
