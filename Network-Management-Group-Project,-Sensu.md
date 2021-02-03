@@ -1,4 +1,4 @@
-[Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operations/deploy-sensu/install-sensu/)
+Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operations/deploy-sensu/install-sensu/)
 
 For Centos:
 
@@ -20,4 +20,13 @@ For Centos:
 6. _Set up your username and password_
 * export SENSU_BACKEND_CLUSTER_ADMIN_USERNAME=YOUR_USERNAME
 * export SENSU_BACKEND_CLUSTER_ADMIN_PASSWORD=YOUR_PASSWORD
-sensu-backend init
+* sensu-backend init
+
+7. _Web Client_
+* After starting the Sensu backend, open the web UI by visiting http://localhost:3000.
+* You may need to replace localhost with the hostname or IP address where the Sensu backend is running.
+* Log in using your Sensu Creds
+* If you are using DOcker and did not change adm creds you can use username admin and password P@ssw0rd!.
+* Otherwise your creds are the ones you set in step 6
+
+
