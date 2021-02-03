@@ -2,17 +2,17 @@
 
 For Centos:
 
-1. Add the Sensu repository
+1. _Add the Sensu repository_
 * curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash
 
-2. Install the sensu-go-backend package
+2._ Install the sensu-go-backend package_
 * sudo yum install sensu-go-backend
 
-3. Copy the config template from the docs
+3. _Copy the config template from the docs_
 * sudo curl -L https://docs.sensu.io/sensu-go/latest/files/backend.yml -o /etc/sensu/backend.yml
 
-4. Start sensu-backend using a service manager
+4. _Start sensu-backend using a service manager_
 * sudo service sensu-backend start
 
-5. Verify that the backend is running
+5. _Verify that the backend is running_
 * service sensu-backend status
