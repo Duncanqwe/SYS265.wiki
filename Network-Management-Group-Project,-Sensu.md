@@ -34,7 +34,7 @@ Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutor
 * curl http://127.0.0.1:8080/health
 * Should output "Healthy": true
 
-**Installing Sensuctl:**
+**Installing Sensuctl If you would rather a command-line:**
 
 1. _sensuctl_
 * command-line tool for managing resources within Sensu.
@@ -67,3 +67,17 @@ Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutor
 
 2. _Install the sensu-go-agent package_
 * sudo yum install sensu-go-agent
+
+3. _Configure Sensu Agent and Start it_
+* _Configure with_ sensu-agent start or an /etc/sensu/agent.yml file
+* _You have to use the_ --backend-url _flag_
+
+4. _Copy the config template from the docs_
+*  sudo curl -L https://docs.sensu.io/sensu-go/latest/files/agent.yml -o /etc/sensu/agent.yml
+
+5. _Start sensu-agent using a service manager_
+* service sensu-agent start
+* for a complete configuration and list of flags go [here](https://docs.sensu.io/sensu-go/latest/observability-pipeline/observe-schedule/agent/#configuration-via-flags)
+
+6. _Keepalive Events_
+* _To confirm that the agent is registered with Sensu and is sending keepalive events, open the entity page in the web ui or run_ sensuctl entity list
