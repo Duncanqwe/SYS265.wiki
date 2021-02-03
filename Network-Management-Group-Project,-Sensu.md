@@ -1,9 +1,9 @@
 Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operations/deploy-sensu/install-sensu/)
 
-**Sensu Backend Install For Centos:**
+**Sensu Backend Install For Centos:**\
 
-1. _Add the Sensu repository_
-* curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash
+1. _Add the Sensu repository_\
+* curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash\
 
 2. _Install the sensu-go-backend package_
 * sudo yum install sensu-go-backend
