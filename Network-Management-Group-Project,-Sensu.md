@@ -53,8 +53,17 @@ Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutor
 * --password 'YOUR_PASSWORD' \
 * --namespace default \
 * --url 'http://127.0.0.1:8080'
- * _The -n flag triggers non-interactive mode_
- * _Run sensuctl config view to see your user profile_
+* _The -n flag triggers non-interactive mode_
+* _Run sensuctl config view to see your user profile_
 
 5. Change the default admin password
 * sensuctl user change-password --interactive
+
+**Installing and Setting up Sensu Agents**
+* _Agents are supported on Ubuntu/Debian, RHEL/CentOS, Windows, and Docker._
+
+1. Add the Sensu repository
+* curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash
+
+2. _Install the sensu-go-agent package_
+* sudo yum install sensu-go-agent
