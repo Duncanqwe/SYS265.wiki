@@ -47,9 +47,14 @@ Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutor
 * sudo yum install sensu-go-cli
 
 4. _To start using sensuctl, run sensuctl configure and log in with your user credentials, namespace, and Sensu backend URL._
-* _Use the following code to configure sensuctl with default values_
+ * _Use the following code to configure sensuctl with default values_
 * sensuctl configure -n \
 * --username 'YOUR_USERNAME' \
 * --password 'YOUR_PASSWORD' \
 * --namespace default \
 * --url 'http://127.0.0.1:8080'
+ * _The -n flag triggers non-interactive mode_
+ * _Run sensuctl config view to see your user profile_
+
+5. Change the default admin password
+* sensuctl user change-password --interactive
