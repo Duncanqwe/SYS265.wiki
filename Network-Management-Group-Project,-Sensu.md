@@ -1,4 +1,5 @@
-Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operations/deploy-sensu/install-sensu/)
+Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operations/deploy-sensu/install-sensu/)  
+Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-using-firewalld-on-centos-7)
 
 **Sensu Backend Install For Centos:**
 
