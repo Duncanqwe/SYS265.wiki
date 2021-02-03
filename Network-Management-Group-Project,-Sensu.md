@@ -16,3 +16,8 @@ For Centos:
 
 5. _Verify that the backend is running_
 * service sensu-backend status
+
+6. _Set up your username and password_
+* export SENSU_BACKEND_CLUSTER_ADMIN_USERNAME=YOUR_USERNAME
+* export SENSU_BACKEND_CLUSTER_ADMIN_PASSWORD=YOUR_PASSWORD
+sensu-backend init
