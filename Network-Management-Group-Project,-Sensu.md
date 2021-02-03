@@ -33,3 +33,10 @@ Credit: [Sensu installation Page](https://docs.sensu.io/sensu-go/latest/operatio
 * curl http://127.0.0.1:8080/health
 * Should output "Healthy": true
 
+**Installing Sensuctl:**
+
+1. _sensuctl_
+* command-line tool for managing resources within Sensu.
+* It calls Sensu’s HTTP API to create, read, update, and delete resources, events, and entities.
+
+2.
