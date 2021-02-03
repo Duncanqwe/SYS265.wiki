@@ -81,3 +81,18 @@ Working with firewalls: [Firewalls](https://www.digitalocean.com/community/tutor
 
 6. _Keepalive Events_
 * _To confirm that the agent is registered with Sensu and is sending keepalive events, open the entity page in the web ui or run_ sensuctl entity list
+
+7._ To run an example event run the following in the events API:_  
+curl -X POST \  
+-H 'Content-Type: application/json' \  
+-d '{  
+  "check": {  
+    "metadata": {  
+      "name": "check-mysql-status"  
+    },  
+    "status": 1,  
+    "output": "could not connect to mysql"  
+  }  
+}' \  
+http://127.0.0.1:3031/events
+* _To make an ok event change the_ status _to_ 0_, or change the_ output _to_ connected to mysql _for a different event_
