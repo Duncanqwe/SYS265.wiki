@@ -5,6 +5,10 @@ Fill out:
 - DHCP Server
 - Gateway
 - DNS
+
 MAKE SURE YOU SAVE
+
 Disable your static IP if you are using one
+
 ipconfig /all | To check if your changes went through
+
