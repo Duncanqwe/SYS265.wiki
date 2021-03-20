@@ -16,3 +16,4 @@ failed to start networkmanager.service: unit networkmanager.service not found
 
 run the command `sudo netplan generate`
 
+Update Hostname `sudo hostname set-hostname "hostname"`
