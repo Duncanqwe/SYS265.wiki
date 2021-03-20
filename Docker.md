@@ -17,3 +17,6 @@ failed to start networkmanager.service: unit networkmanager.service not found
 run the command `sudo netplan generate`
 
 Update Hostname `sudo hostname set-hostname "hostname"`
+
+To make a sudo user on Ubuntu `usermod -aG sudo username`
+
