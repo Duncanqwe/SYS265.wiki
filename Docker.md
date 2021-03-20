@@ -1,12 +1,15 @@
 Setting up Netplan for static network
-`network:
+```
+network:
   ethernets:
     ens160:
       addresses: [10.0.5.12/24]
       gateway4: 10.0.5.2
       nameservers:
         addresses: [10.0.5.5, 10.0.5.2]
-  version: 2`
+  version: 2
+```
+
 if you get the error:
 
 failed to start networkmanager.service: unit networkmanager.service not found
