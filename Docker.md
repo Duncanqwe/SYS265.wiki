@@ -25,3 +25,5 @@ Follow the first three steps to set up: https://www.digitalocean.com/community/t
 Follow the first step to set up docker compose: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04
 
 Docker Run Commands Page: https://docs.docker.com/engine/reference/commandline/run/
+
+To open a port on linux: `ss -na | grep :(port)`
