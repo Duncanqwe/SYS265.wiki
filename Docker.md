@@ -20,6 +20,8 @@ Update Hostname `sudo hostname set-hostname "hostname"`
 
 To make a sudo user on Ubuntu `usermod -aG sudo username`
 
-Follow the first three steps to set up:https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+Follow the first three steps to set up: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04
+
+Follow the first step to set up docker compose: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04
 
 Docker Run Commands Page: https://docs.docker.com/engine/reference/commandline/run/
